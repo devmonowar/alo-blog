@@ -1,7 +1,7 @@
 === Alo Blog ===
 Contributors: kstmonowar
 Requires at least: 6.4
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -33,6 +33,9 @@ Appearance > Customize > Theme Options: footer credit text, page sidebar positio
 Post in the WordPress.org support forum for Alo Blog, or open an issue at https://github.com/devmonowar/alo-blog. Please include your WordPress version and steps to reproduce.
 
 == Changelog ==
+
+= 1.1.2 =
+* Tested with WordPress 7.2. No functional changes.
 
 = 1.1.1 =
 * Six full-width block patterns (Hero, Featured Posts, Latest Posts, Follow Along, About the Author, Quote) with a 1200px preview width, replacing the Hero Intro, Post Grid and Subscribe Note patterns. New Alo Blog Posts pattern category.

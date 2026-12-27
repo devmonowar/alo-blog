@@ -33,7 +33,7 @@ msgstr ""
 
 #. Author URI of the theme
 #: style.css
-msgid "https://devmonowar.github.io/"
+msgid "https://devmonowar.com/"
 msgstr ""
 
 #. Theme URI of the theme

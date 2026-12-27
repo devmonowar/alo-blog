@@ -39,7 +39,7 @@ Requires WordPress 6.4+ and PHP 7.4+.
 
 ## Author
 
-Monowar Hossain — https://devmonowar.github.io/
+Monowar Hossain — https://devmonowar.com/
 
 ## License
 

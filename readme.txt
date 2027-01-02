@@ -34,6 +34,9 @@ Post in the WordPress.org support forum for Alo Blog, or open an issue at https:
 
 == Changelog ==
 
+= 1.1.3 =
+* Updated: author link now points to devmonowar.com. No functional changes.
+
 = 1.1.2 =
 * Tested with WordPress 7.2. No functional changes.
 
